@@ -1,0 +1,3 @@
+23-LN-1234|Liezelle Mangunay|BSIT-C|90.00
+23-LN-4567|Mikha Mottt|BSTM-A|85.00
+23-LN-2145|Matsa Love|BSHM-B|87.00
