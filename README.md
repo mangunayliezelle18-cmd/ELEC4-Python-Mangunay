@@ -22,7 +22,22 @@
 - `python set1/p3/p3_record_manager.py`
 - `python set1/p4/p4_exceptions.py`
 
-> **Note:** Terminal execution outputs for Set 1 are stored inside each activity's `screenshots/` folder.
+### Set 1 Output Screenshots
+
+#### P1: Student Grade Calculator
+![P1 Failed Case](set1/p1/screenshots/p1_failed.png)
+![P1 Passed Case](set1/p1/screenshots/p1_passed.png)
+
+#### P2: Custom Utilities Module
+![P2 Output](set1/p2/screenshots/p2_output.png)
+
+#### P3: Student Record Manager
+![P3 Output 1](set1/p3/screenshots/p3_output.png)
+![P3 Output 2](set1/p3/screenshots/p3_output2.png)
+
+#### P4: Safe Menu Program
+![P4 Output 1](set1/p4/screenshots/p4_output.png)
+![P4 Output 2](set1/p4/screenshots/p4_output2.png)
 
 ---
 
