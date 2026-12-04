@@ -45,14 +45,17 @@
 ### Set 2 Output Screenshots
 
 #### P5: Student Information File System
-![P5 Saved Records](set2/p5/screenshots/p5_saved.png)
-![P5 Search and Update](set2/p5/screenshots/p5_search_update.png)
+![P5 Output 1](set2/p5/screenshots/output_1.png)
+![P5 Output 2](set2/p5/screenshots/output_2.png)
+![P5 Output 3](set2/p5/screenshots/output_3.png)
+![P5 Output 4](set2/p5/screenshots/output_4.png)
 
 #### P6: Recursion Toolkit
-![P6 Recursion Output](set2/p6/screenshots/p6_output.png)
+![P6 Output 1](set2/p6/screenshots/output_1.png)
+![P6 Output 2](set2/p6/screenshots/output_2.png)
 
 #### P7: Student Management System with Classes
-![P7 Classes Output](set2/p7/screenshots/p7_output.png)
+![P7 Output](set2/p7/screenshots/output.png)
 
 #### P8: Inheritance and Polymorphism
-![P8 Inheritance Output](set2/p8/screenshots/p8_output.png)
+![P8 Output](set2/p8/screenshots/Screenshot%202026-12-04%20123807.png)
